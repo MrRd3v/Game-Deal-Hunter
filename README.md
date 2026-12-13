@@ -47,24 +47,24 @@ Encontrar el mejor descuento para un videojuego suele requerir consultar múltip
 
 ### 1. Acceso y Panel principal
 
-<img src="screenshots/Screenshots_login.png" width="250" alt="Login">
+<img src="screenshots/Screenshot_login.png" width="250" alt="Login">
 
-<img src="screenshots/Screenshots_dashboard.png" width="250" alt="Dashboard">
+<img src="screenshots/Screenshot_dashboard.png" width="250" alt="Dashboard">
 
 
 ### 2. Catálogo de ofertas y Lista de objetivos (Wishlist)
 
-<img src="screenshots/Screenshots_catalogo.png" width="250" alt="Catalogo">
+<img src="screenshots/Screenshot_catalogo.png" width="250" alt="Catalogo">
 
-<img src="screenshots/Screenshots_misObjetivos.png" width="250" alt="WishList">
+<img src="screenshots/Screenshot_misObjetivos.png" width="250" alt="WishList">
 
 ### 3. Detalle del videojuego (ViewPager2 + TabLayout)
 
-<img src="screenshots/Screenshots_detalle_general.png" width="250" alt="Detalle General">
+<img src="screenshots/Screenshot_detalle_general.png" width="250" alt="Detalle General">
 
-<img src="screenshots/Screenshots_detalle_ofertas.png" width="250" alt="Detalle Ofertas">
+<img src="screenshots/Screenshot_detalle_ofertas.png" width="250" alt="Detalle Ofertas">
 
-<img src="screenshots/Screenshots_detalle_gestion.png" width="250" alt="Detalle Gestion">
+<img src="screenshots/Screenshot_detalle_gestion.png" width="250" alt="Detalle Gestion">
 
 
 ---
