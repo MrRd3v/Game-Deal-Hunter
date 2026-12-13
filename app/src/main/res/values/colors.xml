@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de colores inspirada en Steam -->
+    <color name="steam_dark_bg">#171A21</color>
+    <color name="steam_card_bg">#1B2838</color>
+    <color name="steam_card_bg_light">#213244</color>
+    <color name="steam_blue_container">#2A475E</color>
+    <color name="steam_accent_blue">#66C0F4</color>
+    <color name="steam_accent_blue_dark">#1999E3</color>
+    <color name="steam_text_primary">#FFFFFF</color>
+    <color name="steam_text_secondary">#C7D5E0</color>
+    <color name="steam_text_muted">#8F98A0</color>
+
+    <!-- Botones y estados de Steam -->
+    <color name="steam_green_accent">#A4D007</color>
+    <color name="steam_green_button">#5C7E10</color>
+    <color name="steam_green_badge">#4C6B22</color>
+    <color name="steam_red_danger">#E74C3C</color>
+    <color name="steam_red_button">#A93226</color>
+
+    <!-- Colores base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

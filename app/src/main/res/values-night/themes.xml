@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (Modo Oscuro). -->
+    <style name="Base.Theme.TrackerWishList" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/steam_dark_bg</item>
+        <item name="android:statusBarColor">@color/steam_dark_bg</item>
+        <item name="android:navigationBarColor">@color/steam_dark_bg</item>
+
+        <item name="colorPrimary">@color/steam_accent_blue</item>
+        <item name="colorOnPrimary">@color/steam_dark_bg</item>
+        <item name="colorSecondary">@color/steam_green_accent</item>
+        <item name="colorOnSecondary">@color/steam_dark_bg</item>
+
+        <item name="colorSurface">@color/steam_card_bg</item>
+        <item name="colorOnSurface">@color/steam_text_primary</item>
+        <item name="colorSurfaceVariant">@color/steam_blue_container</item>
+        <item name="colorOnSurfaceVariant">@color/steam_text_secondary</item>
+    </style>
+</resources>

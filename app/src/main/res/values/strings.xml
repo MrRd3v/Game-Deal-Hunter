@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Game Deal Hunter</string>
+    <string name="login_title">Game Deal Hunter</string>
+    <string name="login_subtitle">Tu portal de ofertas y seguimiento de juegos</string>
+    <string name="hint_username">Nombre de usuario</string>
+    <string name="btn_login">Acceder</string>
+    <string name="error_empty_username">Por favor, introduce un nombre de usuario</string>
+    <string name="dialog_create_user_title">Usuario no encontrado</string>
+    <string name="dialog_create_user_msg">El usuario "%1$s" no existe en el sistema. ¿Deseas crear un nuevo perfil con este nombre?</string>
+    <string name="btn_create_and_enter">Crear y acceder</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <string name="dashboard_welcome">¡Hola, %1$s!</string>
+    <string name="dashboard_subtitle">Bienvenido a tu centro de control de videojuegos</string>
+    <string name="dashboard_wishlist_count_label">Juegos en tu punto de mira</string>
+    <string name="btn_go_catalogo">Ir al Catálogo de Ofertas</string>
+    <string name="btn_go_wishlist">Ir a mi Wishlist</string>
+    <string name="btn_logout">Cerrar sesión</string>
+
+    <string name="catalogo_title">Catálogo de Ofertas</string>
+    <string name="hint_search_catalogo">Buscar ofertas por título...</string>
+    <string name="error_network">No se pudieron cargar las ofertas. Comprueba tu conexión a internet.</string>
+    <string name="btn_retry">Reintentar</string>
+
+    <string name="wishlist_title">Mis objetivos</string>
+    <string name="hint_search_wishlist">Filtrar por título...</string>
+    <string name="wishlist_empty">No hay juegos en tu punto de mira</string>
+
+    <string name="tab_general">General</string>
+    <string name="tab_ofertas">Ofertas</string>
+    <string name="tab_gestion">Gestión</string>
+    <string name="detalle_title">Detalle del Juego</string>
+    <string name="precio_minimo_historico">Precio mínimo histórico: %1$s €</string>
+    <string name="btn_add_wishlist">Añadir al punto de mira</string>
+    <string name="btn_remove_wishlist">Eliminar del punto de mira</string>
+    <string name="status_in_wishlist">✓ Este juego está en tu punto de mira</string>
+    <string name="status_not_in_wishlist">Este juego no está en tu punto de mira</string>
+    <string name="perfil_activo">Perfil activo: %1$s</string>
+    <string name="btn_buscar">Buscar</string>
+    <string name="volver">Volver</string>
+    <string name="ofertas_vacias">No se encontraron ofertas en tiendas</string>
+</resources>

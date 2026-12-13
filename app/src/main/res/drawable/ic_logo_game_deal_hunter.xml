@@ -1,0 +1,88 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="200"
+    android:viewportHeight="190">
+
+    <!-- 1. Cuerpo principal del mando (Azul marino oscuro) -->
+    <path
+        android:fillColor="#1B2838"
+        android:pathData="M 100,54 L 126,54 C 130,54 133,50 139,50 L 151,50 C 158,50 163,54 166,61 C 172,74 176,104 176,128 C 176,141 167,149 156,149 C 148,149 142,143 137,132 L 130,116 C 127,112 123,111 118,111 L 82,111 C 77,111 73,112 70,116 L 63,132 C 58,143 52,149 44,149 C 33,149 24,141 24,128 C 24,104 28,74 34,61 C 37,54 42,50 49,50 L 61,50 C 67,50 70,54 74,54 Z" />
+
+    <!-- 2. Base circular de la cruceta izquierda -->
+    <path
+        android:fillColor="#32465A"
+        android:pathData="M 53,62 A 17,17 0 1,0 53,96 A 17,17 0 1,0 53,62 Z" />
+
+    <!-- Cruceta (D-Pad) -->
+    <path
+        android:fillColor="#1B2838"
+        android:pathData="M 49.5,69 H 56.5 V 75.5 H 63 V 82.5 H 56.5 V 89 H 49.5 V 82.5 H 43 V 75.5 H 49.5 Z" />
+
+    <!-- 3. Base circular de los botones derechos -->
+    <path
+        android:fillColor="#32465A"
+        android:pathData="M 147,62 A 17,17 0 1,0 147,96 A 17,17 0 1,0 147,62 Z" />
+
+    <!-- 4 botones de acción -->
+    <path
+        android:fillColor="#1B2838"
+        android:pathData="M 147,65.7 A 3.3,3.3 0 1,0 147,72.3 A 3.3,3.3 0 1,0 147,65.7 Z M 147,85.7 A 3.3,3.3 0 1,0 147,92.3 A 3.3,3.3 0 1,0 147,85.7 Z M 137,75.7 A 3.3,3.3 0 1,0 137,82.3 A 3.3,3.3 0 1,0 137,75.7 Z M 157,75.7 A 3.3,3.3 0 1,0 157,82.3 A 3.3,3.3 0 1,0 157,75.7 Z" />
+
+    <!-- 4. Joysticks analógicos inferiores -->
+    <path
+        android:fillColor="#32465A"
+        android:pathData="M 79,96.5 A 10.5,10.5 0 1,0 79,117.5 A 10.5,10.5 0 1,0 79,96.5 Z M 121,96.5 A 10.5,10.5 0 1,0 121,117.5 A 10.5,10.5 0 1,0 121,96.5 Z" />
+    <path
+        android:fillColor="#253646"
+        android:pathData="M 79,99.5 A 7.5,7.5 0 1,0 79,114.5 A 7.5,7.5 0 1,0 79,99.5 Z M 121,99.5 A 7.5,7.5 0 1,0 121,114.5 A 7.5,7.5 0 1,0 121,99.5 Z" />
+
+    <!-- 5. Punto de mira rojo (Anillo exterior grueso) -->
+    <path
+        android:strokeColor="#E53935"
+        android:strokeWidth="4.2"
+        android:pathData="M 100,52 A 36,36 0 1,0 100,124 A 36,36 0 1,0 100,52 Z" />
+
+    <!-- Anillo interior fino -->
+    <path
+        android:strokeColor="#E53935"
+        android:strokeWidth="2.0"
+        android:pathData="M 100,67 A 21,21 0 1,0 100,109 A 21,21 0 1,0 100,67 Z" />
+
+    <!-- Líneas principales de la mira -->
+    <path
+        android:strokeColor="#E53935"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M 100,41 L 100,76 M 100,100 L 100,135 M 53,88 L 73,88 M 127,88 L 147,88" />
+
+    <!-- Marcas transversales de precisión (ticks) -->
+    <path
+        android:strokeColor="#E53935"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 96.5,60 H 103.5 M 96.5,116 H 103.5 M 71,84.5 V 91.5 M 129,84.5 V 91.5" />
+
+    <!-- 6. Máscara invisible (#1B2838) para cortar el anillo fino detrás de GDH -->
+    <path
+        android:fillColor="#1B2838"
+        android:pathData="M 73,79 H 127 V 97 H 73 Z" />
+
+    <!-- 7. Letras GDH en blanco -->
+    <!-- G -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 89.5,85.2 H 85.8 C 85.5,84.2 84.5,83.8 83.2,83.8 C 80.9,83.8 79.6,85.3 79.6,88 C 79.6,90.7 80.9,92.2 83.3,92.2 C 85.2,92.2 86.4,91.2 86.6,89.6 H 83.2 V 87.1 H 89.8 V 88.6 C 89.8,92.6 87.2,95 83.2,95 C 78.8,95 76,92.2 76,88 C 76,83.8 78.8,81 83.2,81 C 86.8,81 89.1,82.7 89.5,85.2 Z" />
+
+    <!-- D -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M 93,81 H 99.5 C 103.9,81 106.5,83.7 106.5,88 C 106.5,92.3 103.9,95 99.5,95 H 93 Z M 96.5,83.8 V 92.2 H 99.3 C 101.8,92.2 103,90.7 103,88 C 103,85.3 101.8,83.8 99.3,83.8 Z" />
+
+    <!-- H -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 109.5,81 H 113.1 V 86.5 H 119.9 V 81 H 123.5 V 95 H 119.9 V 89.4 H 113.1 V 95 H 109.5 Z" />
+
+</vector>
