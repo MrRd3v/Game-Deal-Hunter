@@ -1,8 +1,4 @@
-<p align="center">
-  <!-- Sustituye la ruta por la imagen PNG/SVG exportada del logotipo (recurso vectorial original en app/src/main/res/drawable/ic_logo_game_deal_hunter.xml) -->
-  <!-- <img src="docs/ic_logo_game_deal_hunter.png" alt="Logo de Game Deal Hunter" width="220" /> -->
-  <strong>Logotipo del proyecto:</strong> ![Logo](screenshots/logo.png)
-</p>
+<img src="screenshots/logo.png" width="250" alt="Logotipo">
 
 # Game Deal Hunter
 
@@ -51,25 +47,24 @@ Encontrar el mejor descuento para un videojuego suele requerir consultar múltip
 
 ### 1. Acceso y Panel principal
 
-![Login](screenshots/Screenshot_login.png)
+<img src="screenshots/Screenshots_login.png" width="250" alt="Login">
 
-![Dashboard](screenshots/Screenshot_dashboard.png)
+<img src="screenshots/Screenshots_dashboard.png" width="250" alt="Dashboard">
 
 
 ### 2. Catálogo de ofertas y Lista de objetivos (Wishlist)
 
-![Catalogo](screenshots/Screenshot_catalogo.png)
+<img src="screenshots/Screenshots_catalogo.png" width="250" alt="Catalogo">
 
-![WhisList](screenshots/Screenshot_misObjetivos.png)
+<img src="screenshots/Screenshots_misObjetivos.png" width="250" alt="WishList">
 
 ### 3. Detalle del videojuego (ViewPager2 + TabLayout)
 
-![Detalle General](screenshots/Screenshot_detalle_general.png)
+<img src="screenshots/Screenshots_detalle_general.png" width="250" alt="Detalle General">
 
-![Detalle Ofertas](screenshots/Screenshot_detalle_ofertas.png)
+<img src="screenshots/Screenshots_detalle_ofertas.png" width="250" alt="Detalle Ofertas">
 
-![Detalle Gestion](screenshots/Screenshot_detalle_gestion.png)
-
+<img src="screenshots/Screenshots_detalle_gestion.png" width="250" alt="Detalle Gestion">
 
 
 ---
@@ -115,7 +110,7 @@ El proyecto sigue el patrón **MVVM (Model - View - ViewModel)**:
 ### Pasos para ejecutar el proyecto
 1. Clona el repositorio en tu equipo:
    ```bash
-   git clone <URL_DEL_REPOSITORIO>
+   git clone https://github.com/MrRd3v/Game-Deal-Hunter.git
    cd TrackerWishList
    ```
 2. Abre la carpeta del proyecto en **Android Studio** (*File > Open*).
